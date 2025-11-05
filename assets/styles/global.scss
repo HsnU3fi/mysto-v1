@@ -1,0 +1,227 @@
+@font-face {
+    font-family: 'IranSans';
+    src: url('assets/fonts/iransans/IRANSansWeb_Light.woff2') format('woff2'),
+    url('assets/fonts/iransans/IRANSansWeb_Light.woff') format('woff');
+    font-weight: normal;
+}
+
+body {
+    font-family: 'IranSans', sans-serif;
+    background-color: #282828;
+}
+
+@keyframes move {
+    100% {
+        transform: translate3d(0, 0, 1px) rotate(360deg);
+    }
+}
+
+.background {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: #3E1E68;
+    overflow: hidden;
+}
+
+.bgi {
+    width: 1vmin;
+    height: 1vmin;
+    border-radius: 3vmin;
+    backface-visibility: hidden;
+    position: absolute;
+    animation: move;
+    animation-duration: 40ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    background: #31bb80;
+    overflow: hidden;
+
+    @for $i from 0 through 19 {
+        &:nth-child(#{$i}) {
+            color: #31bb80;
+
+            @if $i == 0 {
+                top: 63%;
+                left: 16%;
+                animation-duration: 61s;
+                animation-delay: -77s;
+                transform-origin: -4vw 22vh;
+                box-shadow: 12vmin 0 1.5841212951387005vmin currentColor;
+            }
+
+            @if $i == 1 {
+                top: 77%;
+                left: 24%;
+                animation-duration: 70s;
+                animation-delay: -89s;
+                transform-origin: -16vw 2vh;
+                box-shadow: -12vmin 0 1.7342026948295486vmin currentColor;
+            }
+
+            @if $i == 2 {
+                top: 64%;
+                left: 12%;
+                animation-duration: 31s;
+                animation-delay: -64s;
+                transform-origin: 23vw -8vh;
+                box-shadow: -12vmin 0 1.600237338199831vmin currentColor;
+            }
+
+            @if $i == 3 {
+                top: 71%;
+                left: 7%;
+                animation-duration: 30s;
+                animation-delay: -83s;
+                transform-origin: -14vw -10vh;
+                box-shadow: -12vmin 0 1.9693322216665416vmin currentColor;
+            }
+
+            @if $i == 4 {
+                top: 41%;
+                left: 3%;
+                animation-duration: 66s;
+                animation-delay: -16s;
+                transform-origin: -19vw 19vh;
+                box-shadow: 12vmin 0 1.7085738136339255vmin currentColor;
+            }
+
+            @if $i == 5 {
+                top: 6%;
+                left: 7%;
+                animation-duration: 49s;
+                animation-delay: -22s;
+                transform-origin: 19vw 19vh;
+                box-shadow: -12vmin 0 2.081166934027265vmin currentColor;
+            }
+
+            @if $i == 6 {
+                top: 49%;
+                left: 65%;
+                animation-duration: 15s;
+                animation-delay: -98s;
+                transform-origin: -23vw 7vh;
+                box-shadow: 12vmin 0 1.787526353541843vmin currentColor;
+            }
+
+            @if $i == 7 {
+                top: 80%;
+                left: 75%;
+                animation-duration: 81s;
+                animation-delay: -57s;
+                transform-origin: 3vw -24vh;
+                box-shadow: 12vmin 0 1.6142851806191507vmin currentColor;
+            }
+
+            @if $i == 8 {
+                top: 65%;
+                left: 89%;
+                animation-duration: 60s;
+                animation-delay: -83s;
+                transform-origin: -7vw -17vh;
+                box-shadow: 12vmin 0 1.787226943242104vmin currentColor;
+            }
+
+            @if $i == 9 {
+                top: 28%;
+                left: 81%;
+                animation-duration: 93s;
+                animation-delay: -38s;
+                transform-origin: 12vw 9vh;
+                box-shadow: -12vmin 0 1.9236807207110873vmin currentColor;
+            }
+
+            @if $i == 10 {
+                top: 86%;
+                left: 95%;
+                animation-duration: 43s;
+                animation-delay: -38s;
+                transform-origin: 2vw -9vh;
+                box-shadow: 12vmin 0 2.0226784113821914vmin currentColor;
+            }
+
+            @if $i == 11 {
+                top: 27%;
+                left: 85%;
+                animation-duration: 11s;
+                animation-delay: -94s;
+                transform-origin: -4vw -2vh;
+                box-shadow: -12vmin 0 1.7388934074915818vmin currentColor;
+            }
+
+            @if $i == 12 {
+                top: 29%;
+                left: 6%;
+                animation-duration: 70s;
+                animation-delay: -74s;
+                transform-origin: 17vw -22vh;
+                box-shadow: 12vmin 0 2.229500702179317vmin currentColor;
+            }
+
+            @if $i == 13 {
+                top: 99%;
+                left: 61%;
+                animation-duration: 105s;
+                animation-delay: -32s;
+                transform-origin: -19vw 23vh;
+                box-shadow: 12vmin 0 2.0677941439602257vmin currentColor;
+            }
+
+            @if $i == 14 {
+                top: 20%;
+                left: 82%;
+                animation-duration: 82s;
+                animation-delay: -72s;
+                transform-origin: 12vw -12vh;
+                box-shadow: -12vmin 0 1.964885585826149vmin currentColor;
+            }
+
+            @if $i == 15 {
+                top: 89%;
+                left: 6%;
+                animation-duration: 42s;
+                animation-delay: -25s;
+                transform-origin: 12vw -20vh;
+                box-shadow: 12vmin 0 2.227539431163466vmin currentColor;
+            }
+
+            @if $i == 16 {
+                top: 10%;
+                left: 15%;
+                animation-duration: 49s;
+                animation-delay: -92s;
+                transform-origin: 24vw -10vh;
+                box-shadow: -12vmin 0 1.5729317254285722vmin currentColor;
+            }
+
+            @if $i == 17 {
+                top: 37%;
+                left: 24%;
+                animation-duration: 8s;
+                animation-delay: -8s;
+                transform-origin: 22vw 15vh;
+                box-shadow: -12vmin 0 1.5068376231789455vmin currentColor;
+            }
+
+            @if $i == 18 {
+                top: 68%;
+                left: 31%;
+                animation-duration: 88s;
+                animation-delay: -36s;
+                transform-origin: -21vw 25vh;
+                box-shadow: 12vmin 0 1.8052954236628205vmin currentColor;
+            }
+
+            @if $i == 19 {
+                top: 59%;
+                left: 65%;
+                animation-duration: 23s;
+                animation-delay: -86s;
+                transform-origin: -1vw -8vh;
+                box-shadow: 12vmin 0 2.489197960730066vmin currentColor;
+            }
+        }
+    }
+}
